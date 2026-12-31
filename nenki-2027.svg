@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1440" viewBox="0 0 1200 1440" role="img" aria-labelledby="title description">
+  <title id="title">2027年に亡くなった方の回忌早見表</title>
+  <desc id="description">2027年に亡くなった場合の1周忌から100回忌までの年を一覧にした表。</desc>
+  <rect width="1200" height="1440" fill="#f6f8f7"/>
+  <rect x="0" y="0" width="1200" height="18" fill="#d66b3a"/>
+
+  <text x="100" y="104" fill="#243a35" font-family="'Yu Gothic', 'Meiryo', sans-serif" font-size="58" font-weight="700">回忌早見表</text>
+  <text x="102" y="165" fill="#53615c" font-family="'Yu Gothic', 'Meiryo', sans-serif" font-size="30">2027年に亡くなった方の場合</text>
+
+  <rect x="100" y="205" width="1000" height="76" rx="10" fill="#e6efec"/>
+  <text x="132" y="255" fill="#243a35" font-family="'Yu Gothic', 'Meiryo', sans-serif" font-size="31" font-weight="600">亡くなった年</text>
+  <text x="404" y="255" fill="#243a35" font-family="'Yu Gothic', 'Meiryo', sans-serif" font-size="36" font-weight="700">2027年</text>
+  <text x="1060" y="255" fill="#4169a1" text-anchor="end" font-family="'Yu Gothic', 'Meiryo', sans-serif" font-size="24" font-weight="600">基準</text>
+
+  <rect x="100" y="315" width="1000" height="76" rx="10" fill="#243a35"/>
+  <text x="150" y="365" fill="#ffffff" font-family="'Yu Gothic', 'Meiryo', sans-serif" font-size="28" font-weight="700">法要を行う年</text>
+  <text x="575" y="365" fill="#ffffff" font-family="'Yu Gothic', 'Meiryo', sans-serif" font-size="28" font-weight="700">回忌</text>
+  <text x="1050" y="365" fill="#ffffff" text-anchor="end" font-family="'Yu Gothic', 'Meiryo', sans-serif" font-size="25" font-weight="700">亡くなった年から</text>
+
+  <g font-family="'Yu Gothic', 'Meiryo', sans-serif">
+    <rect x="100" y="391" width="1000" height="82" fill="#ffffff"/>
+    <text x="150" y="446" fill="#243a35" font-size="38" font-weight="700">2028年</text>
+    <text x="575" y="446" fill="#d66b3a" font-size="36" font-weight="700">1周忌</text>
+    <text x="1050" y="446" fill="#53615c" text-anchor="end" font-size="27">翌年（1年後）</text>
+
+    <rect x="100" y="473" width="1000" height="82" fill="#edf3f1"/>
+    <text x="150" y="528" fill="#243a35" font-size="38" font-weight="700">2029年</text>
+    <text x="575" y="528" fill="#4169a1" font-size="36" font-weight="700">3回忌</text>
+    <text x="1050" y="528" fill="#53615c" text-anchor="end" font-size="27">2年後</text>
+
+    <rect x="100" y="555" width="1000" height="82" fill="#ffffff"/>
+    <text x="150" y="610" fill="#243a35" font-size="38" font-weight="700">2033年</text>
+    <text x="575" y="610" fill="#4169a1" font-size="36" font-weight="700">7回忌</text>
+    <text x="1050" y="610" fill="#53615c" text-anchor="end" font-size="27">6年後</text>
+
+    <rect x="100" y="637" width="1000" height="82" fill="#edf3f1"/>
+    <text x="150" y="692" fill="#243a35" font-size="38" font-weight="700">2039年</text>
+    <text x="575" y="692" fill="#4169a1" font-size="36" font-weight="700">13回忌</text>
+    <text x="1050" y="692" fill="#53615c" text-anchor="end" font-size="27">12年後</text>
+
+    <rect x="100" y="719" width="1000" height="82" fill="#ffffff"/>
+    <text x="150" y="774" fill="#243a35" font-size="38" font-weight="700">2043年</text>
+    <text x="575" y="774" fill="#4169a1" font-size="36" font-weight="700">17回忌</text>
+    <text x="1050" y="774" fill="#53615c" text-anchor="end" font-size="27">16年後</text>
+
+    <rect x="100" y="801" width="1000" height="82" fill="#edf3f1"/>
+    <text x="150" y="856" fill="#243a35" font-size="38" font-weight="700">2049年</text>
+    <text x="575" y="856" fill="#4169a1" font-size="36" font-weight="700">23回忌</text>
+    <text x="1050" y="856" fill="#53615c" text-anchor="end" font-size="27">22年後</text>
+
+    <rect x="100" y="883" width="1000" height="82" fill="#ffffff"/>
+    <text x="150" y="938" fill="#243a35" font-size="38" font-weight="700">2053年</text>
+    <text x="575" y="938" fill="#4169a1" font-size="36" font-weight="700">27回忌</text>
+    <text x="1050" y="938" fill="#53615c" text-anchor="end" font-size="27">26年後</text>
+
+    <rect x="100" y="965" width="1000" height="82" fill="#edf3f1"/>
+    <text x="150" y="1020" fill="#243a35" font-size="38" font-weight="700">2059年</text>
+    <text x="575" y="1020" fill="#4169a1" font-size="36" font-weight="700">33回忌</text>
+    <text x="1050" y="1020" fill="#53615c" text-anchor="end" font-size="27">32年後</text>
+
+    <rect x="100" y="1047" width="1000" height="82" fill="#ffffff"/>
+    <text x="150" y="1102" fill="#243a35" font-size="38" font-weight="700">2076年</text>
+    <text x="575" y="1102" fill="#4169a1" font-size="36" font-weight="700">50回忌</text>
+    <text x="1050" y="1102" fill="#53615c" text-anchor="end" font-size="27">49年後</text>
+
+    <rect x="100" y="1129" width="1000" height="82" fill="#edf3f1"/>
+    <text x="150" y="1184" fill="#243a35" font-size="38" font-weight="700">2126年</text>
+    <text x="575" y="1184" fill="#4169a1" font-size="36" font-weight="700">100回忌</text>
+    <text x="1050" y="1184" fill="#53615c" text-anchor="end" font-size="27">99年後</text>
+  </g>
+
+  <line x1="100" y1="1238" x2="1100" y2="1238" stroke="#c9d5d1" stroke-width="2"/>
+  <text x="100" y="1290" fill="#243a35" font-family="'Yu Gothic', 'Meiryo', sans-serif" font-size="25" font-weight="600">数え方のポイント</text>
+  <text x="100" y="1333" fill="#53615c" font-family="'Yu Gothic', 'Meiryo', sans-serif" font-size="23">亡くなった年を1回目として数えるため、3回忌は亡くなった年の2年後です。</text>
+  <text x="100" y="1380" fill="#53615c" font-family="'Yu Gothic', 'Meiryo', sans-serif" font-size="21">※実際の法要日程は、ご寺院の案内に合わせてご確認ください。</text>
+</svg>
